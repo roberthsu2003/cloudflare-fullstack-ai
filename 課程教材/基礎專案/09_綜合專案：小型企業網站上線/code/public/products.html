@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:," />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>範例咖啡 · 產品</title>
+  <link rel="stylesheet" href="/site.css" />
+  <nav>
+    <a href="/">首頁</a>
+    <a href="/products">產品</a>
+    <a href="/about">關於我們</a>
+    <a href="/contact">聯絡</a>
+    <a href="/admin">管理</a>
+  </nav>
+  <main>
+    <h1>範例咖啡 · 產品</h1>
+    <form id="search">
+      <label>
+        品名
+        <input name="q" />
+      </label>
+      <select aria-label="焙度" name="roast">
+        <option value="">全部</option>
+        <option>淺焙</option>
+        <option>深焙</option>
+      </select>
+      <button>搜尋</button>
+    </form>
+    <section id="list"></section>
+  </main>
+  <pre id="out" aria-live="polite"></pre>
+  <script type="module" src="/app.js"></script>
+</html>

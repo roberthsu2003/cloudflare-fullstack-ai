@@ -1,0 +1,45 @@
+/* 小螢幕保留左右邊界 */
+body {
+  background: #fffaf0;
+  color: #412817;
+  font: 18px/1.7 system-ui;
+  max-width: 48rem;
+  margin: 5vh auto;
+  padding: 1rem;
+}
+nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-bottom: 2px solid;
+}
+a {
+  color: #175443;
+}
+button,
+input,
+select {
+  padding: 0.6rem;
+  margin: 0.3rem;
+  font: inherit;
+  max-width: 95%;
+  box-sizing: border-box;
+}
+button {
+  background: #175443;
+  color: white;
+  border: 0;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+pre,
+article {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: white;
+  padding: 1rem;
+  font: inherit;
+}
+img {
+  max-width: 100%;
+}

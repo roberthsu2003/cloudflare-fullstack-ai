@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:," />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>範例咖啡 · 聯絡</title>
+  <link rel="stylesheet" href="/site.css" />
+  <nav>
+    <a href="/">首頁</a>
+    <a href="/products">產品</a>
+    <a href="/about">關於我們</a>
+    <a href="/contact">聯絡</a>
+    <a href="/admin">管理</a>
+  </nav>
+  <main>
+    <h1>範例咖啡 · 聯絡</h1>
+    hello@example.com
+    <form data-path="/api/request">
+      <label>
+        電子郵件
+        <input name="email" type="text" required />
+      </label>
+      <label>
+        需求
+        <input
+          name="message"
+          maxlength="500"
+          placeholder="最多 500 字"
+          type="text"
+          required
+        />
+      </label>
+      <div id="challenge"></div>
+      <button>送出詢問</button>
+    </form>
+    <script
+      src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+      defer
+    ></script>
+    <form data-path="/api/ask">
+      <label>
+        問題
+        <input name="question" type="text" required />
+      </label>
+      <button>詢問客服</button>
+    </form>
+    <button id="join">連接真人對話</button>
+    <p id="key"></p>
+    <article id="log"></article>
+    <input aria-label="訊息" id="msg" />
+    <button id="send">傳送</button>
+  </main>
+  <pre id="out" aria-live="polite"></pre>
+  <script type="module" src="/app.js"></script>
+</html>

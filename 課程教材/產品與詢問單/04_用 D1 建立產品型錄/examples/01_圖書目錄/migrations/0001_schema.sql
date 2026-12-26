@@ -1,0 +1,2 @@
+CREATE TABLE items(id INTEGER PRIMARY KEY,value TEXT UNIQUE,n INTEGER DEFAULT 0);
+INSERT INTO items(value) VALUES('海岸攝影'),('山城散步');

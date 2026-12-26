@@ -1,0 +1,1 @@
+CREATE TABLE reports(day TEXT PRIMARY KEY,total INTEGER,done INTEGER);

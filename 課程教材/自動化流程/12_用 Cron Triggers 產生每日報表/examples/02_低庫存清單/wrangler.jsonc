@@ -1,0 +1,17 @@
+{
+  "name": "lab-12-2",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lab-12-2",
+      "database_id": "替換為遠端資料庫識別碼"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "0 0 * * *"
+    ]
+  }
+}

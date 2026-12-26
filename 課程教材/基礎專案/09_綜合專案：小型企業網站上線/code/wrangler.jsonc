@@ -1,0 +1,32 @@
+{
+  "name": "sample-coffee",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "coffee-db",
+      "database_id": "替換為遠端資料庫識別碼"
+    }
+  ],
+  "vars": {
+    "SITE_KEY": "填入公開網站識別碼"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "INFO",
+      "id": "替換為命名空間識別碼"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

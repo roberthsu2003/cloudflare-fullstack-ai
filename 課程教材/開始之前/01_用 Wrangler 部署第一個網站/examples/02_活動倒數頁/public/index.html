@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body {
+      max-width: 42rem;
+      margin: 8vh auto;
+      padding: 1rem;
+      background: #f1f7f7;
+      color: #123;
+      font: 18px/1.7 system-ui;
+    }
+    input,
+    button {
+      padding: 0.5rem;
+      font: inherit;
+    }
+    pre {
+      white-space: pre-wrap;
+    }
+  </style>
+  <title>活動倒數頁</title>
+  <h1>活動倒數頁</h1>
+  河岸市集｜開幕倒數
+  <pre id="out"></pre>
+
+  <script>
+    // 首次開啟時訂出七天後的示範開幕時間
+    const target = Number(localStorage.start) || Date.now() + 7 * 86400000
+    localStorage.start = target
+    setInterval(
+      () =>
+        (document.querySelector('pre').textContent =
+          Math.max(0, Math.ceil((target - Date.now()) / 1000)) + ' 秒'),
+      1000,
+    )
+  </script>
+</html>

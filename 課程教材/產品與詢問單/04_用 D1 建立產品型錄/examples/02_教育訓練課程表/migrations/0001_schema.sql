@@ -1,0 +1,2 @@
+CREATE TABLE items(id INTEGER PRIMARY KEY,value TEXT UNIQUE,n INTEGER DEFAULT 0);
+INSERT INTO items(value) VALUES('會計入門'),('設計實務');

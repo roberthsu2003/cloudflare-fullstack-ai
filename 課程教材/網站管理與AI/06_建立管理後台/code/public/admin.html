@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:," />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>範例咖啡 · 管理</title>
+  <link rel="stylesheet" href="/site.css" />
+  <nav>
+    <a href="/">首頁</a>
+    <a href="/products">產品</a>
+    <a href="/about">關於我們</a>
+    <a href="/contact">聯絡</a>
+    <a href="/admin">管理</a>
+  </nav>
+  <main>
+    <h1>範例咖啡 · 管理</h1>
+    <form data-path="/api/login">
+      <label>
+        管理密碼
+        <input name="password" type="password" required />
+      </label>
+      <button>登入</button>
+    </form>
+    <form data-path="/api/admin/logout"><button>登出</button></form>
+    <form data-path="/api/admin/list"><button>查看產品與詢問單</button></form>
+    <form data-path="/api/admin/product">
+      <label>
+        產品編號
+        <input name="id" type="text" required />
+      </label>
+      <label>
+        品名
+        <input name="name" type="text" required />
+      </label>
+      <label>
+        焙度
+        <input name="roast" type="text" required />
+      </label>
+      <label>
+        價格
+        <input name="price" type="text" required />
+      </label>
+      <label>
+        上架填1下架填0
+        <input name="active" type="text" required />
+      </label>
+      <button>儲存產品</button>
+    </form>
+    <form data-path="/api/admin/status">
+      <label>
+        詢問編號
+        <input name="id" type="text" required />
+      </label>
+      <button>標為已處理</button>
+    </form>
+  </main>
+  <pre id="out" aria-live="polite"></pre>
+  <script type="module" src="/app.js"></script>
+</html>

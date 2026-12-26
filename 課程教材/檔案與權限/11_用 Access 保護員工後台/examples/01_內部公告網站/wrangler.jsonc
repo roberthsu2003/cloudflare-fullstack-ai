@@ -1,0 +1,9 @@
+{
+  "name": "lab-11-1",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "vars": {
+    "ISSUER": "填入團隊網址",
+    "AUD": "填入應用程式識別碼"
+  }
+}

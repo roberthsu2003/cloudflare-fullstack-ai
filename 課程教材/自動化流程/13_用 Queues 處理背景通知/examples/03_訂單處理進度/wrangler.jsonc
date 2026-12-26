@@ -1,0 +1,27 @@
+{
+  "name": "lab-13-3",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lab-13-3",
+      "database_id": "替換為遠端資料庫識別碼"
+    }
+  ],
+  "queues": {
+    "producers": [
+      {
+        "binding": "JOBS",
+        "queue": "lab-13-3-jobs"
+      }
+    ],
+    "consumers": [
+      {
+        "queue": "lab-13-3-jobs",
+        "max_batch_size": 1,
+        "max_retries": 3
+      }
+    ]
+  }
+}

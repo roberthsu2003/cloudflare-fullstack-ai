@@ -1,0 +1,1 @@
+CREATE TABLE notices(id INTEGER PRIMARY KEY,state TEXT);

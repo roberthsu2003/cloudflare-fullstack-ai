@@ -1,0 +1,61 @@
+{
+  "name": "sample-coffee",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "coffee-db",
+      "database_id": "替換為遠端資料庫識別碼"
+    }
+  ],
+  "vars": {
+    "SITE_KEY": "填入公開網站識別碼",
+    "ISSUER": "https://替換團隊名稱.cloudflareaccess.com",
+    "AUD": "填入應用程式識別碼",
+    "MANAGER": "manager@example.com"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "INFO",
+      "id": "替換為命名空間識別碼"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "coffee-files"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "0 0 * * *"
+    ]
+  },
+  "queues": {
+    "producers": [
+      {
+        "binding": "JOBS",
+        "queue": "sample-coffee-jobs"
+      }
+    ],
+    "consumers": [
+      {
+        "queue": "sample-coffee-jobs",
+        "max_batch_size": 1,
+        "max_retries": 3
+      }
+    ]
+  }
+}

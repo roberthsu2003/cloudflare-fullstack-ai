@@ -1,0 +1,14 @@
+{
+  "name": "lab-15-1",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "vectorize": [
+    {
+      "binding": "INDEX",
+      "index_name": "lab-15-1-docs"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  }
+}

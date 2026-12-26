@@ -1,0 +1,12 @@
+{
+  "name": "lab-14-3",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "workflows": [
+    {
+      "binding": "FLOW",
+      "name": "lab-14-3-review",
+      "class_name": "Review"
+    }
+  ]
+}

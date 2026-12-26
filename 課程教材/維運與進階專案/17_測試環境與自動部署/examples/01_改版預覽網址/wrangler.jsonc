@@ -1,0 +1,16 @@
+{
+  "name": "lab-17-1",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "env": {
+    "staging": {
+      "name": "lab-17-1-test",
+      "vars": {
+        "STAGE": "測試"
+      }
+    }
+  },
+  "vars": {
+    "STAGE": "正式"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "lab-05-1",
+  "compatibility_date": "2026-10-01",
+  "main": "worker.js",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lab-05-1",
+      "database_id": "替換為遠端資料庫識別碼"
+    }
+  ],
+  "vars": {
+    "SITE_KEY": "替換公開識別碼"
+  }
+}

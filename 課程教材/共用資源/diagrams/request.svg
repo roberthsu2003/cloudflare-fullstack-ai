@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" style="background-color: #fff" font-family="system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<title>晨光十包的詢問從網頁到 D1</title>
+<desc>訪客在聯絡頁送出需求，Worker 驗證後把新件存進資料表，錯誤的輸入不寫入。</desc>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-size="25" fill="#183553">
+<text x="30" y="48" font-size="31" font-weight="700">範例咖啡　｜　送出詢問後，資料去哪裡？</text>
+<rect x="30" y="88" width="330" height="265" rx="14" fill="#ecf5ff" stroke="#1263ab" stroke-width="2"/>
+<text x="54" y="130">聯絡我們　/contact</text>
+<path d="M30 150H360" stroke="#1263ab"/>
+<rect x="54" y="174" width="282" height="62" rx="6" fill="white" stroke="#1263ab"/>
+<text x="73" y="214">晨光十包</text>
+<rect x="54" y="261" width="154" height="60" rx="10" fill="#1263ab"/>
+<text x="81" y="300" fill="white">送出詢問</text>
+<path d="M373 203h48v-12l26 22-26 22v-12h-48z" fill="#1263ab"/>
+<rect x="460" y="88" width="280" height="181" rx="16" fill="#fff1df" stroke="#c05708" stroke-width="2"/>
+<text x="490" y="132" font-weight="700" fill="#923909">Worker</text>
+<text x="490" y="184">檢查信箱與需求</text><text x="490" y="228">確認驗證結果</text>
+<path d="M600 270v24" stroke="#b12424" stroke-width="3"/>
+<text x="482" y="330" fill="#b12424">失敗就拒絕寫入</text>
+<path d="M752 203h48v-12l26 22-26 22v-12h-48z" fill="#18845a"/>
+<rect x="840" y="88" width="330" height="181" rx="12" fill="#e8f8ed" stroke="#18845a" stroke-width="2"/>
+<text x="860" y="130" fill="#116044">D1　requests</text>
+<path d="M840 149H1170M840 207H1170M945 149V269" stroke="#18845a"/>
+<text x="866" y="187">狀態</text><text x="970" y="187">需求</text>
+<text x="866" y="249">新件</text><text x="970" y="249">晨光十包</text>
+</g></svg>
